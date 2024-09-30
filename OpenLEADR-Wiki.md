@@ -1,5 +1,3 @@
-Welcome to the OpenLEADR wiki!
-
 # OpenADR - 6-Month Priorities
 ## 3.0
 * Bringing the current code into the repos (should be done the week of September 30th, 2024)
