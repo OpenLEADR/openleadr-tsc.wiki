@@ -12,7 +12,7 @@ Welcome to the OpenLEADR wiki!
 ##  2.0 Support Plan
 ## Branding (OpenLEADR)
 ## Announcement on new work on OpenADR 3.0
-## Document which outlines what is currently covered by the project, whihc isn't, and what would be in scope. 
+## Document which outlines what is currently covered by the project, which isn't, and what would be out of scope.
 
 # Longer term priorities
 * Consider hosting algorithms for optimizing various devices (heat pump, etc)
